@@ -78,6 +78,10 @@ src/ogrenci1_veri_hazirlama/
   s04_ts_structure.py       zaman serisi yapısı analizi, grafikler, otomatik rapor
 src/ogrenci2_veri_kalitesi/
   s05_data_quality.py       eksik ölçüm, tekrar, uç değer analizi; temiz + bayraklı veri üretir
+src/ogrenci3_aggregation/
+  s06_aggregations.py       saatlik / günlük / haftalık / abone bazlı aggregation tabloları
+  s06b_benchmark.py         100K/1M/5M × CSV/Parquet × DataFrame/SQL, cache, shuffle partition ölçümleri
+  s06c_report.py            metriklerden docs/ogrenci3_bulgular.md üretir
 notebooks/                  Colab notebook'ları (ogrenciN_colab.ipynb)
 docs/                       raporlar ve figürler
 metrics/                    JSON ölçümler (süre, boyut, istatistik)
@@ -176,7 +180,7 @@ df = spark.read.parquet(str(subset_path("1m", "parquet")))
 |---|---|---|---|
 | 1 | Smart-meter verisini hazırlama, zaman serisi yapısı | `src/ogrenci1_veri_hazirlama/` | canonical Parquet, 100K/1M/5M kümeleri, `docs/ogrenci1_bulgular.md` |
 | 2 | Eksik ölçüm, uç değer, veri kalitesi | `src/ogrenci2_veri_kalitesi/` | `readings_clean.parquet` (Drive: `ogrenci2_cikti`), `docs/ogrenci2_bulgular.md` |
-| 3 | Spark ile saatlik/günlük/haftalık/abone aggregation | `src/ogrenci3_.../` | |
+| 3 | Spark ile saatlik/günlük/haftalık/abone aggregation | `src/ogrenci3_aggregation/` | aggregation tabloları (Drive: `ogrenci3_cikti/agg`), `docs/ogrenci3_bulgular.md`, `metrics/s06_*` |
 | 4 | Tüketim tahmini / kullanıcı profili sınıflandırma | `src/ogrenci4_.../` | |
 | 5 | Pik talep, performans karşılaştırması, dashboard | `src/ogrenci5_.../` | |
 
