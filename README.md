@@ -82,6 +82,9 @@ src/ogrenci3_aggregation/
   s06_aggregations.py       saatlik / günlük / haftalık / abone bazlı aggregation tabloları
   s06b_benchmark.py         100K/1M/5M × CSV/Parquet × DataFrame/SQL, cache, shuffle partition ölçümleri
   s06c_report.py            metriklerden docs/ogrenci3_bulgular.md üretir
+src/ogrenci4_tahmin/
+  s07a_kumeleme.py          hane profili kümeleme (24 saatlik tüketim şekli, Spark MLlib KMeans)
+  s07b_tahmin.py            ertesi gün saatlik tüketim ve pik tahmini (Spark MLlib GBT) + eğitim boyutu deneyi
 notebooks/                  Colab notebook'ları (ogrenciN_colab.ipynb)
 docs/                       raporlar ve figürler
 metrics/                    JSON ölçümler (süre, boyut, istatistik)
@@ -135,6 +138,28 @@ pip install -r requirements.txt          # Java 11+ gerekir
 Colab için: `notebooks/ogrenci1_colab.ipynb`. Bellek/çekirdek ayarı ortam değişkeniyle:
 `EBV_DRIVER_MEMORY=12g EBV_SPARK_CORES=8 EBV_SHUFFLE_PARTITIONS=64 ./run_ogrenci1.sh real-full`
 
+## Öğrenci 4: Mac'te yerel çalıştırma
+
+Öğrenci 4 Colab yerine kendi bilgisayarında (Apple M1, 16 GB) yerel modda çalıştı: sunumda internet ve Drive bağlantısı
+gerekmeden Spark birkaç saniyede açılıyor. Kurulum (bir kez):
+
+```bash
+brew install openjdk@17 uv              # Spark 3.5 Java 8/11/17 ister; sistemdeki Java 23 desteklenmiyor
+uv venv --python 3.11 .venv             # projeye özel Python 3.11 (sistemdeki 3.14 PySpark 3.5 ile test edilmedi)
+uv pip install --python .venv/bin/python -r requirements.txt jupyter
+export JAVA_HOME=/opt/homebrew/opt/openjdk@17
+```
+
+Veri: Drive'daki `ogrenci3_cikti/agg` klasörü `data/ogrenci3_cikti/agg` altına açılır (yaklaşık 22 MB). Çalıştırma:
+
+```bash
+.venv/bin/python -m src.ogrenci4_tahmin.s07a_kumeleme     # ~40 sn
+.venv/bin/python -m src.ogrenci4_tahmin.s07b_tahmin       # birkaç dakika
+```
+
+`src/ogrenci4_tahmin/common.py`, Spark'ın Python işçilerinin sürücüyle aynı Python'u kullanmasını sağlar
+(`PYSPARK_PYTHON`); ayarlanmazsa Mac'te sistemdeki `python3` açılır ve `PYTHON_VERSION_MISMATCH` hatası alınır.
+
 ## Ortak veri sözleşmesi (tüm ekip)
 
 Herkes `data/processed/readings.parquet` veya `data/subsets/<boyut>/<format>` okur. Yollar `src/common/config.py`'de.
@@ -181,7 +206,7 @@ df = spark.read.parquet(str(subset_path("1m", "parquet")))
 | 1 | Smart-meter verisini hazırlama, zaman serisi yapısı | `src/ogrenci1_veri_hazirlama/` | canonical Parquet, 100K/1M/5M kümeleri, `docs/ogrenci1_bulgular.md` |
 | 2 | Eksik ölçüm, uç değer, veri kalitesi | `src/ogrenci2_veri_kalitesi/` | `readings_clean.parquet` (Drive: `ogrenci2_cikti`), `docs/ogrenci2_bulgular.md` |
 | 3 | Spark ile saatlik/günlük/haftalık/abone aggregation | `src/ogrenci3_aggregation/` | aggregation tabloları (Drive: `ogrenci3_cikti/agg`), `docs/ogrenci3_bulgular.md`, `metrics/s06_*` |
-| 4 | Tüketim tahmini / kullanıcı profili sınıflandırma | `src/ogrenci4_.../` | |
+| 4 | Tüketim tahmini / kullanıcı profili sınıflandırma | `src/ogrenci4_tahmin/` | profil kümeleri, tahminler, `docs/ogrenci4_bulgular.md`, `metrics/s07*`, `notebooks/ogrenci4_tahmin.ipynb` |
 | 5 | Pik talep, performans karşılaştırması, dashboard | `src/ogrenci5_.../` | |
 
 ## Lisans / atıf

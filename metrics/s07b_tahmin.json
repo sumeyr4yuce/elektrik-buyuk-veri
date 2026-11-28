@@ -1,0 +1,69 @@
+{
+  "egitim_baslangic": "2012-05-25",
+  "test_baslangic": "2013-09-01",
+  "oznitelikler": [
+    "dun_ayni_saat",
+    "gecen_hafta_ayni_saat",
+    "son7gun_ort",
+    "saat",
+    "gun",
+    "ay"
+  ],
+  "isinma_sn": 16.6,
+  "boyut_deneyi": [
+    {
+      "egitim_satir": 100045,
+      "sure_sn": 38.2,
+      "satir_per_sn": 2619,
+      "test_mae": 0.2025
+    },
+    {
+      "egitim_satir": 1001864,
+      "sure_sn": 66.1,
+      "satir_per_sn": 15157,
+      "test_mae": 0.1993
+    },
+    {
+      "egitim_satir": 2577015,
+      "sure_sn": 196.6,
+      "satir_per_sn": 13108,
+      "test_mae": 0.1996
+    }
+  ],
+  "sonuc": {
+    "tum_saatler": {
+      "model_mae": 0.1996,
+      "dun_ayni_saat_mae": 0.2252,
+      "iyilesme": 0.1137
+    },
+    "aksam_17_21": {
+      "model_mae": 0.2721,
+      "dun_ayni_saat_mae": 0.3096,
+      "iyilesme": 0.1211
+    },
+    "ortalama_tuketim_kwh": 0.4589
+  },
+  "oznitelik_onemi": {
+    "dun_ayni_saat": 0.0717,
+    "gecen_hafta_ayni_saat": 0.0587,
+    "son7gun_ort": 0.7313,
+    "saat": 0.0876,
+    "gun": 0.0196,
+    "ay": 0.0311
+  },
+  "gunluk_pik": {
+    "gun_sayisi": 180,
+    "model": {
+      "pik_mae_kwh": 0.0318,
+      "pik_hata_yuzde": 4.42,
+      "pik_saati_tam_isabet": 0.6333,
+      "pik_saati_1saat_icinde": 0.9778
+    },
+    "dun_ayni_saat": {
+      "pik_mae_kwh": 0.0342,
+      "pik_hata_yuzde": 4.74,
+      "pik_saati_tam_isabet": 0.5278,
+      "pik_saati_1saat_icinde": 0.9611
+    }
+  }
+}
