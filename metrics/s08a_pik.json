@@ -3,14 +3,14 @@
     "agg": "/content/elektrik-buyuk-veri/data/ogrenci3_cikti/agg"
   },
   "timings": {
-    "01_stable_days": 11.196,
-    "02_groups": 18.244,
-    "A_peak_days": 3.942,
-    "A_load_duration": 5.482,
-    "B1_group_contribution": 23.246,
-    "B2_coincidence": 13.26,
-    "B3_own_peak_alignment": 3.593,
-    "figures": 1.415
+    "01_stable_days": 8.936,
+    "02_groups": 16.98,
+    "A_peak_days": 2.941,
+    "A_load_duration": 2.789,
+    "B1_group_contribution": 26.113,
+    "B2_coincidence": 11.017,
+    "B3_own_peak_alignment": 5.119,
+    "figures": 1.434
   },
   "days": {
     "stable_days": 641,
@@ -313,25 +313,29 @@
         "meter_share": 0.0043,
         "peak_energy_share": 0.0064,
         "daily_energy_share": 0.0054,
-        "peak_index": 1.493
+        "peak_index": 1.493,
+        "peak_vs_daily": 1.176
       },
       "Adversity": {
         "meter_share": 0.2732,
         "peak_energy_share": 0.1958,
         "daily_energy_share": 0.2179,
-        "peak_index": 0.717
+        "peak_index": 0.717,
+        "peak_vs_daily": 0.899
       },
       "Affluent": {
         "meter_share": 0.4723,
         "peak_energy_share": 0.5768,
         "daily_energy_share": 0.5652,
-        "peak_index": 1.221
+        "peak_index": 1.221,
+        "peak_vs_daily": 1.02
       },
       "Comfortable": {
         "meter_share": 0.2503,
         "peak_energy_share": 0.221,
         "daily_energy_share": 0.2115,
-        "peak_index": 0.883
+        "peak_index": 0.883,
+        "peak_vs_daily": 1.045
       }
     },
     "cluster_name": {
@@ -339,19 +343,22 @@
         "meter_share": 0.4441,
         "peak_energy_share": 0.3942,
         "daily_energy_share": 0.3865,
-        "peak_index": 0.888
+        "peak_index": 0.888,
+        "peak_vs_daily": 1.02
       },
       "Gece ağırlıklı (01:00)": {
         "meter_share": 0.0298,
         "peak_energy_share": 0.0191,
         "daily_energy_share": 0.0683,
-        "peak_index": 0.642
+        "peak_index": 0.642,
+        "peak_vs_daily": 0.28
       },
       "Geç akşam pikli (20:00)": {
         "meter_share": 0.5261,
         "peak_energy_share": 0.5867,
         "daily_energy_share": 0.5452,
-        "peak_index": 1.115
+        "peak_index": 1.115,
+        "peak_vs_daily": 1.076
       }
     }
   },
