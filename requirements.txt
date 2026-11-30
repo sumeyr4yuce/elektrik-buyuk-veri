@@ -4,6 +4,8 @@ pandas>=2.0
 numpy>=1.24
 pyarrow>=14.0
 matplotlib>=3.7
+psutil>=5.9        # Öğrenci 5: bellek ölçümü
+plotly>=5.18       # Öğrenci 5: dashboard
 # Diğer öğrencilerin karşılaştırmaları için (opsiyonel)
 polars>=0.20
 duckdb>=0.10
