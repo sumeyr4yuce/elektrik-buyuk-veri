@@ -1,0 +1,364 @@
+{
+  "data": "ebv_data",
+  "sizes": [
+    "100k",
+    "1m",
+    "5m"
+  ],
+  "repeats": 3,
+  "environment": {
+    "spark": "3.5.3",
+    "master": "local[*]",
+    "cores": 4,
+    "driver_memory": "4g",
+    "shuffle_partitions": "16",
+    "adaptive": "true",
+    "python": "3.11.18",
+    "machine": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39"
+  },
+  "input": {
+    "100k": {
+      "rows": 100000,
+      "csv_bytes": 9356808,
+      "parquet_bytes": 521621
+    },
+    "1m": {
+      "rows": 1000000,
+      "csv_bytes": 94182626,
+      "parquet_bytes": 4716652
+    },
+    "5m": {
+      "rows": 5000000,
+      "csv_bytes": 471160594,
+      "parquet_bytes": 19915308
+    }
+  },
+  "e1": {
+    "100k|csv|dataframe": {
+      "Q1_meter_hourly": 0.524,
+      "Q2_meter_daily": 0.427,
+      "Q3_meter_weekly": 0.495,
+      "Q4_system_daily": 0.508,
+      "total": 2.266,
+      "all_totals": [
+        4.945,
+        2.266,
+        2.097
+      ]
+    },
+    "100k|csv|sql": {
+      "Q1_meter_hourly": 0.481,
+      "Q2_meter_daily": 0.411,
+      "Q3_meter_weekly": 0.427,
+      "Q4_system_daily": 0.479,
+      "total": 2.15,
+      "all_totals": [
+        2.264,
+        1.999,
+        2.15
+      ]
+    },
+    "100k|parquet|dataframe": {
+      "Q1_meter_hourly": 0.307,
+      "Q2_meter_daily": 0.284,
+      "Q3_meter_weekly": 0.307,
+      "Q4_system_daily": 0.329,
+      "total": 1.446,
+      "all_totals": [
+        1.433,
+        1.476,
+        1.446
+      ]
+    },
+    "100k|parquet|sql": {
+      "Q1_meter_hourly": 0.299,
+      "Q2_meter_daily": 0.277,
+      "Q3_meter_weekly": 0.312,
+      "Q4_system_daily": 0.338,
+      "total": 1.476,
+      "all_totals": [
+        1.476,
+        1.286,
+        1.552
+      ]
+    },
+    "1m|csv|dataframe": {
+      "Q1_meter_hourly": 2.36,
+      "Q2_meter_daily": 1.854,
+      "Q3_meter_weekly": 1.947,
+      "Q4_system_daily": 1.951,
+      "total": 8.299,
+      "all_totals": [
+        9.671,
+        8.299,
+        7.92
+      ]
+    },
+    "1m|csv|sql": {
+      "Q1_meter_hourly": 2.717,
+      "Q2_meter_daily": 1.708,
+      "Q3_meter_weekly": 1.791,
+      "Q4_system_daily": 2.173,
+      "total": 8.609,
+      "all_totals": [
+        8.609,
+        8.884,
+        8.343
+      ]
+    },
+    "1m|parquet|dataframe": {
+      "Q1_meter_hourly": 1.136,
+      "Q2_meter_daily": 0.82,
+      "Q3_meter_weekly": 0.904,
+      "Q4_system_daily": 0.866,
+      "total": 3.9,
+      "all_totals": [
+        3.987,
+        3.872,
+        3.9
+      ]
+    },
+    "1m|parquet|sql": {
+      "Q1_meter_hourly": 1.155,
+      "Q2_meter_daily": 0.799,
+      "Q3_meter_weekly": 0.853,
+      "Q4_system_daily": 0.835,
+      "total": 3.938,
+      "all_totals": [
+        3.938,
+        3.964,
+        3.722
+      ]
+    },
+    "5m|csv|dataframe": {
+      "Q1_meter_hourly": 10.679,
+      "Q2_meter_daily": 8.935,
+      "Q3_meter_weekly": 9.353,
+      "Q4_system_daily": 9.963,
+      "total": 39.572,
+      "all_totals": [
+        37.99,
+        40.848,
+        39.572
+      ]
+    },
+    "5m|csv|sql": {
+      "Q1_meter_hourly": 11.524,
+      "Q2_meter_daily": 10.97,
+      "Q3_meter_weekly": 10.703,
+      "Q4_system_daily": 10.401,
+      "total": 43.893,
+      "all_totals": [
+        43.893,
+        44.092,
+        43.266
+      ]
+    },
+    "5m|parquet|dataframe": {
+      "Q1_meter_hourly": 5.982,
+      "Q2_meter_daily": 3.618,
+      "Q3_meter_weekly": 3.268,
+      "Q4_system_daily": 3.302,
+      "total": 16.645,
+      "all_totals": [
+        16.645,
+        17.04,
+        15.204
+      ]
+    },
+    "5m|parquet|sql": {
+      "Q1_meter_hourly": 4.981,
+      "Q2_meter_daily": 3.664,
+      "Q3_meter_weekly": 3.287,
+      "Q4_system_daily": 3.086,
+      "total": 15.313,
+      "all_totals": [
+        15.313,
+        15.243,
+        15.355
+      ]
+    }
+  },
+  "e2": {
+    "100k|csv": {
+      "no_cache": {
+        "Q1_meter_hourly": 0.432,
+        "Q2_meter_daily": 0.391,
+        "Q3_meter_weekly": 0.444,
+        "Q4_system_daily": 0.42,
+        "cache_fill": 0.0,
+        "total": 1.913
+      },
+      "cache": {
+        "Q1_meter_hourly": 0.285,
+        "Q2_meter_daily": 0.241,
+        "Q3_meter_weekly": 0.302,
+        "Q4_system_daily": 0.267,
+        "cache_fill": 1.32,
+        "total": 2.404
+      },
+      "speedup_total": 0.8,
+      "speedup_queries_only": 1.54
+    },
+    "100k|parquet": {
+      "no_cache": {
+        "Q1_meter_hourly": 0.349,
+        "Q2_meter_daily": 0.291,
+        "Q3_meter_weekly": 0.356,
+        "Q4_system_daily": 0.267,
+        "cache_fill": 0.0,
+        "total": 1.421
+      },
+      "cache": {
+        "Q1_meter_hourly": 0.196,
+        "Q2_meter_daily": 0.157,
+        "Q3_meter_weekly": 0.161,
+        "Q4_system_daily": 0.186,
+        "cache_fill": 0.727,
+        "total": 1.449
+      },
+      "speedup_total": 0.98,
+      "speedup_queries_only": 1.8
+    },
+    "1m|csv": {
+      "no_cache": {
+        "Q1_meter_hourly": 2.381,
+        "Q2_meter_daily": 1.712,
+        "Q3_meter_weekly": 1.914,
+        "Q4_system_daily": 1.682,
+        "cache_fill": 0.0,
+        "total": 7.771
+      },
+      "cache": {
+        "Q1_meter_hourly": 0.487,
+        "Q2_meter_daily": 0.322,
+        "Q3_meter_weekly": 0.35,
+        "Q4_system_daily": 0.312,
+        "cache_fill": 3.662,
+        "total": 5.104
+      },
+      "speedup_total": 1.52,
+      "speedup_queries_only": 5.23
+    },
+    "1m|parquet": {
+      "no_cache": {
+        "Q1_meter_hourly": 1.088,
+        "Q2_meter_daily": 0.95,
+        "Q3_meter_weekly": 0.833,
+        "Q4_system_daily": 0.856,
+        "cache_fill": 0.0,
+        "total": 3.788
+      },
+      "cache": {
+        "Q1_meter_hourly": 0.575,
+        "Q2_meter_daily": 0.326,
+        "Q3_meter_weekly": 0.3,
+        "Q4_system_daily": 0.317,
+        "cache_fill": 2.781,
+        "total": 4.244
+      },
+      "speedup_total": 0.89,
+      "speedup_queries_only": 2.46
+    },
+    "5m|csv": {
+      "no_cache": {
+        "Q1_meter_hourly": 10.406,
+        "Q2_meter_daily": 8.878,
+        "Q3_meter_weekly": 8.399,
+        "Q4_system_daily": 8.676,
+        "cache_fill": 0.0,
+        "total": 36.558
+      },
+      "cache": {
+        "Q1_meter_hourly": 2.184,
+        "Q2_meter_daily": 1.219,
+        "Q3_meter_weekly": 1.079,
+        "Q4_system_daily": 0.996,
+        "cache_fill": 17.926,
+        "total": 23.178
+      },
+      "speedup_total": 1.58,
+      "speedup_queries_only": 6.64
+    },
+    "5m|parquet": {
+      "no_cache": {
+        "Q1_meter_hourly": 5.986,
+        "Q2_meter_daily": 3.584,
+        "Q3_meter_weekly": 3.203,
+        "Q4_system_daily": 3.864,
+        "cache_fill": 0.0,
+        "total": 16.727
+      },
+      "cache": {
+        "Q1_meter_hourly": 2.287,
+        "Q2_meter_daily": 1.001,
+        "Q3_meter_weekly": 0.925,
+        "Q4_system_daily": 0.898,
+        "cache_fill": 11.949,
+        "total": 17.358
+      },
+      "speedup_total": 0.96,
+      "speedup_queries_only": 3.26
+    }
+  },
+  "e3": {
+    "size": "5m",
+    "adaptive_enabled": "true",
+    "runs": {
+      "4": {
+        "Q1_meter_hourly": 4.91,
+        "Q2_meter_daily": 3.228,
+        "Q3_meter_weekly": 3.069,
+        "Q4_system_daily": 3.278,
+        "total": 13.929
+      },
+      "16": {
+        "Q1_meter_hourly": 5.827,
+        "Q2_meter_daily": 3.633,
+        "Q3_meter_weekly": 3.748,
+        "Q4_system_daily": 3.714,
+        "total": 16.823
+      },
+      "64": {
+        "Q1_meter_hourly": 5.438,
+        "Q2_meter_daily": 3.685,
+        "Q3_meter_weekly": 3.656,
+        "Q4_system_daily": 3.534,
+        "total": 16.564
+      },
+      "200": {
+        "Q1_meter_hourly": 5.263,
+        "Q2_meter_daily": 3.709,
+        "Q3_meter_weekly": 3.855,
+        "Q4_system_daily": 3.691,
+        "total": 17.031
+      }
+    }
+  },
+  "e4": {
+    "Q1_meter_hourly": {
+      "same_result": true,
+      "same_physical_operators": true,
+      "operators": "HashAggregate → Exchange → HashAggregate → HashAggregate → Exchange → HashAggregate → Filter → FileScan → Filter → Filter → Filter"
+    },
+    "Q2_meter_daily": {
+      "same_result": true,
+      "same_physical_operators": true,
+      "operators": "HashAggregate → Exchange → HashAggregate → HashAggregate → Exchange → HashAggregate → Filter → FileScan → Filter → Filter → Filter"
+    },
+    "Q3_meter_weekly": {
+      "same_result": true,
+      "same_physical_operators": true,
+      "operators": "HashAggregate → Exchange → HashAggregate → HashAggregate → Exchange → HashAggregate → HashAggregate → Exchange → HashAggregate → Filter → FileScan → Filter → Filter → Filter"
+    },
+    "Q4_system_daily": {
+      "same_result": true,
+      "same_physical_operators": true,
+      "operators": "HashAggregate → Exchange → HashAggregate → Project → Filter → HashAggregate → Exchange → HashAggregate → HashAggregate → Exchange → HashAggregate → Filter → FileScan → Filter → Filter → Filter"
+    }
+  },
+  "figures": {
+    "benchmark": "ogr3_benchmark.png",
+    "cache_partition": "ogr3_cache_partition.png"
+  }
+}

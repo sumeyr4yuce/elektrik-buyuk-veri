@@ -1,0 +1,340 @@
+{
+  "input": {
+    "path": "ogrenci2_cikti/clean/readings_clean.parquet",
+    "source": "clean",
+    "rows_in": 8001324,
+    "excluded_meters": [
+      "MAC000037"
+    ],
+    "rows_used": 7931475,
+    "meters_used": 241
+  },
+  "tables": {
+    "meter_hourly": 3966062,
+    "meter_daily": 165715,
+    "meter_weekly": 23869,
+    "system_hourly": 19547,
+    "system_daily": 814,
+    "system_weekly": 117,
+    "meter_profile": 241,
+    "group_summary": 53
+  },
+  "consistency": {
+    "halfhour": 1752033.7129572146,
+    "hourly": 1752033.712957509,
+    "daily": 1752033.7129575002,
+    "weekly": 1752033.7129575007,
+    "max_rel_diff": 1.6810793196725298e-13,
+    "ok": true
+  },
+  "sql_vs_dataframe": {
+    "rows": 165715,
+    "rows_missing_in_one_side": 0,
+    "max_abs_diff_kwh": 0.0
+  },
+  "profile": {
+    "weekday_peak_hour": 19,
+    "weekday_peak_kwh_per_meter": 0.6737,
+    "weekday_min_hour": 4,
+    "weekend_peak_hour": 19,
+    "weekend_peak_kwh_per_meter": 0.688,
+    "peak_to_trough_weekday": 2.64,
+    "season_peak_hour": {
+      "autumn": 19,
+      "spring": 20,
+      "summer": 20,
+      "winter": 19
+    },
+    "season_peak_kwh_per_meter": {
+      "autumn": 0.6862,
+      "spring": 0.6558,
+      "summer": 0.5064,
+      "winter": 0.8243
+    }
+  },
+  "system_daily": {
+    "days": 814,
+    "date_min": "2011-12-07",
+    "date_max": "2014-02-27",
+    "mean_daily_kwh_per_meter": 10.973,
+    "median_active_meters": 229.0,
+    "peak_hour_share": {
+      "1": 0.0037,
+      "11": 0.0012,
+      "12": 0.0025,
+      "13": 0.0012,
+      "14": 0.0012,
+      "15": 0.0012,
+      "16": 0.0037,
+      "17": 0.0135,
+      "18": 0.1499,
+      "19": 0.4447,
+      "20": 0.2764,
+      "21": 0.0995,
+      "22": 0.0012
+    },
+    "peak_hour_mode": 19,
+    "peak_hour_share_17_21": 0.984,
+    "load_factor_mean": 0.657,
+    "load_factor_by_season": {
+      "autumn": 0.62,
+      "spring": 0.661,
+      "summer": 0.688,
+      "winter": 0.657
+    },
+    "kwh_per_meter_by_season": {
+      "autumn": 10.355,
+      "spring": 10.637,
+      "summer": 8.536,
+      "winter": 13.332
+    },
+    "weekend_over_weekday": 1.035,
+    "stable_panel_from": "2012-05-25",
+    "stable_panel_to": "2014-02-27",
+    "stable_panel_days": 641,
+    "top10_peak_days_stable": [
+      {
+        "date": "2013-01-20",
+        "peak_hour": 19,
+        "peak_kwh_per_meter": 1.0271,
+        "daily_kwh_per_meter": 16.553,
+        "active_meters": 236
+      },
+      {
+        "date": "2013-01-18",
+        "peak_hour": 18,
+        "peak_kwh_per_meter": 0.9879,
+        "daily_kwh_per_meter": 15.706,
+        "active_meters": 236
+      },
+      {
+        "date": "2013-01-21",
+        "peak_hour": 19,
+        "peak_kwh_per_meter": 0.9645,
+        "daily_kwh_per_meter": 15.618,
+        "active_meters": 236
+      },
+      {
+        "date": "2013-01-13",
+        "peak_hour": 20,
+        "peak_kwh_per_meter": 0.9449,
+        "daily_kwh_per_meter": 14.172,
+        "active_meters": 237
+      },
+      {
+        "date": "2013-02-24",
+        "peak_hour": 19,
+        "peak_kwh_per_meter": 0.9414,
+        "daily_kwh_per_meter": 14.535,
+        "active_meters": 234
+      },
+      {
+        "date": "2013-01-19",
+        "peak_hour": 18,
+        "peak_kwh_per_meter": 0.9409,
+        "daily_kwh_per_meter": 16.403,
+        "active_meters": 236
+      },
+      {
+        "date": "2013-02-11",
+        "peak_hour": 19,
+        "peak_kwh_per_meter": 0.9375,
+        "daily_kwh_per_meter": 14.715,
+        "active_meters": 236
+      },
+      {
+        "date": "2013-01-17",
+        "peak_hour": 19,
+        "peak_kwh_per_meter": 0.9361,
+        "daily_kwh_per_meter": 14.751,
+        "active_meters": 236
+      },
+      {
+        "date": "2012-12-12",
+        "peak_hour": 19,
+        "peak_kwh_per_meter": 0.9359,
+        "daily_kwh_per_meter": 15.04,
+        "active_meters": 237
+      },
+      {
+        "date": "2013-01-25",
+        "peak_hour": 19,
+        "peak_kwh_per_meter": 0.9327,
+        "daily_kwh_per_meter": 14.805,
+        "active_meters": 236
+      }
+    ],
+    "top10_peak_days_all": [
+      {
+        "date": "2012-02-12",
+        "peak_hour": 19,
+        "peak_kwh_per_meter": 1.2457,
+        "daily_kwh_per_meter": 18.173,
+        "active_meters": 48
+      },
+      {
+        "date": "2012-02-02",
+        "peak_hour": 19,
+        "peak_kwh_per_meter": 1.1927,
+        "daily_kwh_per_meter": 17.316,
+        "active_meters": 48
+      },
+      {
+        "date": "2012-02-08",
+        "peak_hour": 19,
+        "peak_kwh_per_meter": 1.1443,
+        "daily_kwh_per_meter": 17.862,
+        "active_meters": 48
+      },
+      {
+        "date": "2012-02-05",
+        "peak_hour": 19,
+        "peak_kwh_per_meter": 1.1287,
+        "daily_kwh_per_meter": 18.167,
+        "active_meters": 48
+      },
+      {
+        "date": "2012-02-03",
+        "peak_hour": 18,
+        "peak_kwh_per_meter": 1.1152,
+        "daily_kwh_per_meter": 17.052,
+        "active_meters": 48
+      },
+      {
+        "date": "2012-01-17",
+        "peak_hour": 18,
+        "peak_kwh_per_meter": 1.0959,
+        "daily_kwh_per_meter": 15.583,
+        "active_meters": 47
+      },
+      {
+        "date": "2012-01-04",
+        "peak_hour": 19,
+        "peak_kwh_per_meter": 1.0947,
+        "daily_kwh_per_meter": 14.718,
+        "active_meters": 47
+      },
+      {
+        "date": "2012-02-19",
+        "peak_hour": 19,
+        "peak_kwh_per_meter": 1.0756,
+        "daily_kwh_per_meter": 14.901,
+        "active_meters": 48
+      },
+      {
+        "date": "2012-01-14",
+        "peak_hour": 17,
+        "peak_kwh_per_meter": 1.0749,
+        "daily_kwh_per_meter": 16.31,
+        "active_meters": 47
+      },
+      {
+        "date": "2012-02-04",
+        "peak_hour": 19,
+        "peak_kwh_per_meter": 1.0667,
+        "daily_kwh_per_meter": 17.532,
+        "active_meters": 48
+      }
+    ],
+    "corr_daily_kwh_vs_peak": 0.954
+  },
+  "system_weekly": {
+    "weeks": 117,
+    "complete_weeks": 115,
+    "stable_weeks": 90,
+    "max_week_stable": "2013-01-14",
+    "min_week_stable": "2013-08-19",
+    "max_over_min_stable": 1.92,
+    "acorn_order_share_all": 0.974,
+    "acorn_order_share_stable": 0.978,
+    "affluent_top_share_stable": 1.0
+  },
+  "meter_profile": {
+    "meters": 241,
+    "mean_daily_kwh_quantiles": {
+      "0.05": 2.8,
+      "0.25": 5.29,
+      "0.5": 8.62,
+      "0.75": 12.99,
+      "0.95": 26.38
+    },
+    "max_over_min_mean_daily": 37.5,
+    "typical_peak_hour_counts": {
+      "0": 8,
+      "2": 1,
+      "4": 1,
+      "5": 1,
+      "6": 2,
+      "7": 8,
+      "8": 15,
+      "9": 7,
+      "10": 4,
+      "11": 4,
+      "12": 9,
+      "13": 4,
+      "14": 4,
+      "15": 4,
+      "16": 10,
+      "17": 30,
+      "18": 26,
+      "19": 47,
+      "20": 24,
+      "21": 17,
+      "22": 9,
+      "23": 6
+    },
+    "weekend_weekday_ratio_median": 1.025,
+    "winter_summer_ratio_median": 1.316,
+    "load_factor_median": 0.58,
+    "evening_share_median": 0.305,
+    "night_share_median": 0.138,
+    "by_acorn_grouped": {
+      "ACORN-U": {
+        "meters": 1,
+        "mean_daily_kwh": 14.33
+      },
+      "Adversity": {
+        "meters": 67,
+        "mean_daily_kwh": 8.25
+      },
+      "Affluent": {
+        "meters": 114,
+        "mean_daily_kwh": 12.52
+      },
+      "Comfortable": {
+        "meters": 59,
+        "mean_daily_kwh": 9.54
+      }
+    }
+  },
+  "daily_completeness": {
+    "meter_days": 165715,
+    "complete_share": 0.9951
+  },
+  "figures": {
+    "sistem_gunluk": "ogr3_sistem_gunluk.png",
+    "saatlik_mevsim": "ogr3_saatlik_mevsim.png",
+    "pik_saati": "ogr3_pik_saati.png",
+    "haftalik_acorn": "ogr3_haftalik_acorn.png",
+    "abone_profil": "ogr3_abone_profil.png"
+  },
+  "timings": {
+    "0_load_cache": 22.45,
+    "1_meter_hourly": 6.373,
+    "2_meter_daily": 2.449,
+    "3_meter_weekly": 0.94,
+    "4_system_hourly": 1.216,
+    "5_system_daily": 3.017,
+    "6_system_weekly": 0.283,
+    "7_meter_profile": 7.34,
+    "8_group_rollup": 0.987,
+    "9_checks": 2.987,
+    "10_write_parquet": 10.512,
+    "11_to_pandas_figures": 4.7
+  },
+  "spark": {
+    "version": "3.5.3",
+    "master": "local[*]",
+    "shuffle_partitions": "16"
+  }
+}
