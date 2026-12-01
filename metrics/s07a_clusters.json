@@ -1,0 +1,194 @@
+{
+  "period": {
+    "train_start": "2012-05-25",
+    "train_end_exclusive": "2013-09-01"
+  },
+  "timings": {
+    "profiles": 6.851,
+    "kmeans_search": 31.314
+  },
+  "meters": 240,
+  "stage1": {
+    "silhouette": {
+      "2": 0.8556,
+      "3": 0.2375,
+      "4": 0.2172,
+      "5": 0.2469,
+      "6": 0.2107
+    },
+    "cluster_sizes": {
+      "2": [
+        232,
+        8
+      ],
+      "3": [
+        124,
+        111,
+        5
+      ],
+      "4": [
+        91,
+        81,
+        63,
+        5
+      ],
+      "5": [
+        87,
+        67,
+        58,
+        23,
+        5
+      ],
+      "6": [
+        71,
+        71,
+        56,
+        36,
+        5,
+        1
+      ]
+    },
+    "best_k": 2
+  },
+  "stage2": {
+    "silhouette": {
+      "2": 0.234,
+      "3": 0.2245,
+      "4": 0.1578,
+      "5": 0.159,
+      "6": 0.1745
+    },
+    "cluster_sizes": {
+      "2": [
+        127,
+        105
+      ],
+      "3": [
+        85,
+        74,
+        73
+      ],
+      "4": [
+        68,
+        64,
+        61,
+        39
+      ],
+      "5": [
+        69,
+        65,
+        46,
+        46,
+        6
+      ],
+      "6": [
+        54,
+        50,
+        48,
+        47,
+        27,
+        6
+      ]
+    },
+    "best_k": 2
+  },
+  "method": "iki aşamalı KMeans",
+  "final_k": 3,
+  "clusters": [
+    {
+      "cluster": 0,
+      "name": "Geç akşam pikli (20:00)",
+      "meters": 127,
+      "share": 0.5292,
+      "mean_daily_kwh": 10.67,
+      "peak_hour_local": 20,
+      "night_share": 0.1628,
+      "day_share": 0.2862,
+      "evening_share": 0.2994
+    },
+    {
+      "cluster": 1,
+      "name": "Erken akşam pikli, gündüz yüksek (18:00)",
+      "meters": 105,
+      "share": 0.4375,
+      "mean_daily_kwh": 9.659,
+      "peak_hour_local": 18,
+      "night_share": 0.1256,
+      "day_share": 0.3374,
+      "evening_share": 0.2993
+    },
+    {
+      "cluster": 2,
+      "name": "Gece ağırlıklı (01:00)",
+      "meters": 8,
+      "share": 0.0333,
+      "mean_daily_kwh": 14.997,
+      "peak_hour_local": 1,
+      "night_share": 0.5277,
+      "day_share": 0.1793,
+      "evening_share": 0.1191
+    }
+  ],
+  "acorn_crosstab": [
+    {
+      "cluster": 0,
+      "cluster_name": "Geç akşam pikli (20:00)",
+      "acorn_grouped": "Comfortable",
+      "count": 32
+    },
+    {
+      "cluster": 2,
+      "cluster_name": "Gece ağırlıklı (01:00)",
+      "acorn_grouped": "Affluent",
+      "count": 4
+    },
+    {
+      "cluster": 2,
+      "cluster_name": "Gece ağırlıklı (01:00)",
+      "acorn_grouped": "Comfortable",
+      "count": 1
+    },
+    {
+      "cluster": 1,
+      "cluster_name": "Erken akşam pikli, gündüz yüksek (18:00)",
+      "acorn_grouped": "Affluent",
+      "count": 43
+    },
+    {
+      "cluster": 0,
+      "cluster_name": "Geç akşam pikli (20:00)",
+      "acorn_grouped": "Adversity",
+      "count": 28
+    },
+    {
+      "cluster": 1,
+      "cluster_name": "Erken akşam pikli, gündüz yüksek (18:00)",
+      "acorn_grouped": "Comfortable",
+      "count": 26
+    },
+    {
+      "cluster": 1,
+      "cluster_name": "Erken akşam pikli, gündüz yüksek (18:00)",
+      "acorn_grouped": "Adversity",
+      "count": 35
+    },
+    {
+      "cluster": 1,
+      "cluster_name": "Erken akşam pikli, gündüz yüksek (18:00)",
+      "acorn_grouped": "ACORN-U",
+      "count": 1
+    },
+    {
+      "cluster": 0,
+      "cluster_name": "Geç akşam pikli (20:00)",
+      "acorn_grouped": "Affluent",
+      "count": 67
+    },
+    {
+      "cluster": 2,
+      "cluster_name": "Gece ağırlıklı (01:00)",
+      "acorn_grouped": "Adversity",
+      "count": 3
+    }
+  ]
+}
