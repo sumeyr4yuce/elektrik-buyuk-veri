@@ -85,6 +85,10 @@ src/ogrenci3_aggregation/
 src/ogrenci4_tahmin/
   s07a_kumeleme.py          hane profili kümeleme (24 saatlik tüketim şekli, Spark MLlib KMeans)
   s07b_tahmin.py            ertesi gün saatlik tüketim ve pik tahmini (Spark MLlib GBT) + eğitim boyutu deneyi
+src/ogrenci5_pik/
+  s08a_pik_analizi.py       pik günleri, yük süresi eğrisi, pike grup katkısı, eşzamanlılık (PySpark)
+  s08b_performans.py        aynı pik talep sorgusu Spark ve pandas ile: 100K/1M/5M × CSV/Parquet, süre + bellek
+  s08c_dashboard.py         metrics/ tablolarından tek dosyalık etkileşimli enerji kullanım dashboard'u (HTML)
 notebooks/                  Colab notebook'ları (ogrenciN_colab.ipynb)
 docs/                       raporlar ve figürler
 metrics/                    JSON ölçümler (süre, boyut, istatistik)
@@ -207,7 +211,7 @@ df = spark.read.parquet(str(subset_path("1m", "parquet")))
 | 2 | Eksik ölçüm, uç değer, veri kalitesi | `src/ogrenci2_veri_kalitesi/` | `readings_clean.parquet` (Drive: `ogrenci2_cikti`), `docs/ogrenci2_bulgular.md` |
 | 3 | Spark ile saatlik/günlük/haftalık/abone aggregation | `src/ogrenci3_aggregation/` | aggregation tabloları (Drive: `ogrenci3_cikti/agg`), `docs/ogrenci3_bulgular.md`, `metrics/s06_*` |
 | 4 | Tüketim tahmini / kullanıcı profili sınıflandırma | `src/ogrenci4_tahmin/` | profil kümeleri, tahminler, `docs/ogrenci4_bulgular.md`, `metrics/s07*`, `notebooks/ogrenci4_tahmin.ipynb` |
-| 5 | Pik talep, performans karşılaştırması, dashboard | `src/ogrenci5_.../` | |
+| 5 | Pik talep, performans karşılaştırması, dashboard | `src/ogrenci5_pik/` | `docs/ogrenci5_bulgular.md`, `docs/dashboard/enerji_dashboard.html`, `metrics/s08*`, `notebooks/ogrenci5_pik_colab.ipynb`, `notebooks/ogrenci5_performans_colab.ipynb` |
 
 ## Lisans / atıf
 

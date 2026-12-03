@@ -1,0 +1,372 @@
+{
+  "input": {
+    "agg": "/content/elektrik-buyuk-veri/data/ogrenci3_cikti/agg"
+  },
+  "timings": {
+    "01_stable_days": 8.936,
+    "02_groups": 16.98,
+    "A_peak_days": 2.941,
+    "A_load_duration": 2.789,
+    "B1_group_contribution": 26.113,
+    "B2_coincidence": 11.017,
+    "B3_own_peak_alignment": 5.119,
+    "figures": 1.434
+  },
+  "days": {
+    "stable_days": 641,
+    "peak_day_quantile": 0.9,
+    "peak_day_threshold_kwh_per_meter": 0.8442,
+    "peak_days": 65,
+    "first": "2012-05-25",
+    "last": "2014-02-27"
+  },
+  "groups": {
+    "cluster_source": "Öğrenci 4 küme merkezlerine en yakın atama (s07a_cluster_centers.csv)",
+    "cluster_sizes": {
+      "Erken akşam pikli, gündüz yüksek (18:00)": 106,
+      "Bilinmiyor": 1,
+      "Geç akşam pikli (20:00)": 127,
+      "Gece ağırlıklı (01:00)": 7
+    },
+    "acorn_sizes": {
+      "Comfortable": 59,
+      "Affluent": 114,
+      "Adversity": 67,
+      "ACORN-U": 1
+    }
+  },
+  "peak_days": {
+    "by_season": {
+      "winter": {
+        "days": 176.0,
+        "peak_days": 49.0,
+        "mean_peak": 0.811,
+        "max_peak": 1.0271,
+        "mean_par": 1.5355,
+        "mean_load_factor": 0.6524,
+        "mean_peak_hour": 18.9091
+      },
+      "spring": {
+        "days": 99.0,
+        "peak_days": 10.0,
+        "mean_peak": 0.6685,
+        "max_peak": 0.9005,
+        "mean_par": 1.5185,
+        "mean_load_factor": 0.6603,
+        "mean_peak_hour": 19.5152
+      },
+      "summer": {
+        "days": 184.0,
+        "peak_days": 0.0,
+        "mean_peak": 0.5179,
+        "max_peak": 0.6724,
+        "mean_par": 1.457,
+        "mean_load_factor": 0.6881,
+        "mean_peak_hour": 19.9837
+      },
+      "autumn": {
+        "days": 182.0,
+        "peak_days": 6.0,
+        "mean_peak": 0.6953,
+        "max_peak": 0.9234,
+        "mean_par": 1.6154,
+        "mean_load_factor": 0.6203,
+        "mean_peak_hour": 18.8132
+      }
+    },
+    "peak_days_by_month": {
+      "1": 21,
+      "2": 16,
+      "3": 9,
+      "4": 1,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 6,
+      "12": 12
+    },
+    "by_dow": {
+      "Pzt": {
+        "mean_peak": 0.684,
+        "mean_peak_hour": 19.25,
+        "peak_days": 9
+      },
+      "Sal": {
+        "mean_peak": 0.6754,
+        "mean_peak_hour": 19.37,
+        "peak_days": 10
+      },
+      "Çar": {
+        "mean_peak": 0.6742,
+        "mean_peak_hour": 19.46,
+        "peak_days": 6
+      },
+      "Per": {
+        "mean_peak": 0.6655,
+        "mean_peak_hour": 19.5,
+        "peak_days": 7
+      },
+      "Cum": {
+        "mean_peak": 0.6499,
+        "mean_peak_hour": 19.37,
+        "peak_days": 5
+      },
+      "Cmt": {
+        "mean_peak": 0.6551,
+        "mean_peak_hour": 18.99,
+        "peak_days": 8
+      },
+      "Paz": {
+        "mean_peak": 0.7002,
+        "mean_peak_hour": 19.05,
+        "peak_days": 20
+      }
+    },
+    "top10_days": [
+      {
+        "date": "2013-01-20",
+        "peak_hour": 19,
+        "peak_kwh_per_meter": 1.0271,
+        "daily_kwh_per_meter": 16.553,
+        "par": 1.489,
+        "season": "winter",
+        "weekend": true
+      },
+      {
+        "date": "2013-01-18",
+        "peak_hour": 18,
+        "peak_kwh_per_meter": 0.9879,
+        "daily_kwh_per_meter": 15.706,
+        "par": 1.51,
+        "season": "winter",
+        "weekend": false
+      },
+      {
+        "date": "2013-01-21",
+        "peak_hour": 19,
+        "peak_kwh_per_meter": 0.9645,
+        "daily_kwh_per_meter": 15.618,
+        "par": 1.482,
+        "season": "winter",
+        "weekend": false
+      },
+      {
+        "date": "2013-01-13",
+        "peak_hour": 20,
+        "peak_kwh_per_meter": 0.9449,
+        "daily_kwh_per_meter": 14.172,
+        "par": 1.6,
+        "season": "winter",
+        "weekend": true
+      },
+      {
+        "date": "2013-02-24",
+        "peak_hour": 19,
+        "peak_kwh_per_meter": 0.9414,
+        "daily_kwh_per_meter": 14.535,
+        "par": 1.554,
+        "season": "winter",
+        "weekend": true
+      },
+      {
+        "date": "2013-01-19",
+        "peak_hour": 18,
+        "peak_kwh_per_meter": 0.9409,
+        "daily_kwh_per_meter": 16.403,
+        "par": 1.377,
+        "season": "winter",
+        "weekend": true
+      },
+      {
+        "date": "2013-02-11",
+        "peak_hour": 19,
+        "peak_kwh_per_meter": 0.9375,
+        "daily_kwh_per_meter": 14.715,
+        "par": 1.529,
+        "season": "winter",
+        "weekend": false
+      },
+      {
+        "date": "2013-01-17",
+        "peak_hour": 19,
+        "peak_kwh_per_meter": 0.9361,
+        "daily_kwh_per_meter": 14.751,
+        "par": 1.523,
+        "season": "winter",
+        "weekend": false
+      },
+      {
+        "date": "2012-12-12",
+        "peak_hour": 19,
+        "peak_kwh_per_meter": 0.9359,
+        "daily_kwh_per_meter": 15.04,
+        "par": 1.493,
+        "season": "winter",
+        "weekend": false
+      },
+      {
+        "date": "2013-01-25",
+        "peak_hour": 19,
+        "peak_kwh_per_meter": 0.9327,
+        "daily_kwh_per_meter": 14.805,
+        "par": 1.512,
+        "season": "winter",
+        "weekend": false
+      }
+    ],
+    "peak_day_runs": {
+      "n_runs": 27,
+      "longest_run_days": 17,
+      "longest_run_start": "2013-01-12",
+      "longest_run_end": "2013-01-28",
+      "share_in_runs_of_2plus": 0.708
+    },
+    "peak_hour_by_season": {
+      "autumn": {
+        "19": 108,
+        "20": 20,
+        "18": 54
+      },
+      "spring": {
+        "18": 5,
+        "19": 44,
+        "21": 6,
+        "20": 44
+      },
+      "summer": {
+        "17": 2,
+        "21": 59,
+        "19": 28,
+        "18": 12,
+        "16": 1,
+        "20": 82
+      },
+      "winter": {
+        "21": 1,
+        "18": 23,
+        "17": 3,
+        "20": 24,
+        "13": 1,
+        "19": 123,
+        "12": 1
+      }
+    }
+  },
+  "load_duration": {
+    "hours": 15384,
+    "max_kwh_per_meter": 1.0271,
+    "mean_kwh_per_meter": 0.4374,
+    "peak_to_mean": 2.348,
+    "p50": 0.4186,
+    "p90": 0.6596,
+    "p99": 0.8407,
+    "hours_above": {
+      "90pct_of_max": 23,
+      "80pct_of_max": 229
+    },
+    "share_hours_above_90pct_of_max": 0.0015,
+    "share_hours_above_80pct_of_max": 0.01489
+  },
+  "own_peak_alignment": {
+    "all_days": {
+      "exact": 0.0972,
+      "within_1h": 0.2564
+    },
+    "peak_days": {
+      "exact": 0.1069,
+      "within_1h": 0.2801
+    },
+    "by_cluster": {
+      "Erken akşam pikli, gündüz yüksek (18:00)": {
+        "exact": 0.0767,
+        "within_1h": 0.2101
+      },
+      "Gece ağırlıklı (01:00)": {
+        "exact": 0.0172,
+        "within_1h": 0.043
+      },
+      "Geç akşam pikli (20:00)": {
+        "exact": 0.1193,
+        "within_1h": 0.3081
+      }
+    }
+  },
+  "coincidence": {
+    "mean": 0.5167,
+    "peak_days": 0.5285,
+    "other_days": 0.5154,
+    "by_season": {
+      "autumn": 0.5415,
+      "spring": 0.4982,
+      "summer": 0.5016,
+      "winter": 0.5173
+    },
+    "corr_with_peak_load": 0.365,
+    "mean_meters_per_day": 229.1
+  },
+  "contribution_peak_days": {
+    "acorn_grouped": {
+      "ACORN-U": {
+        "meter_share": 0.0043,
+        "peak_energy_share": 0.0064,
+        "daily_energy_share": 0.0054,
+        "peak_index": 1.493,
+        "peak_vs_daily": 1.176
+      },
+      "Adversity": {
+        "meter_share": 0.2732,
+        "peak_energy_share": 0.1958,
+        "daily_energy_share": 0.2179,
+        "peak_index": 0.717,
+        "peak_vs_daily": 0.899
+      },
+      "Affluent": {
+        "meter_share": 0.4723,
+        "peak_energy_share": 0.5768,
+        "daily_energy_share": 0.5652,
+        "peak_index": 1.221,
+        "peak_vs_daily": 1.02
+      },
+      "Comfortable": {
+        "meter_share": 0.2503,
+        "peak_energy_share": 0.221,
+        "daily_energy_share": 0.2115,
+        "peak_index": 0.883,
+        "peak_vs_daily": 1.045
+      }
+    },
+    "cluster_name": {
+      "Erken akşam pikli, gündüz yüksek (18:00)": {
+        "meter_share": 0.4441,
+        "peak_energy_share": 0.3942,
+        "daily_energy_share": 0.3865,
+        "peak_index": 0.888,
+        "peak_vs_daily": 1.02
+      },
+      "Gece ağırlıklı (01:00)": {
+        "meter_share": 0.0298,
+        "peak_energy_share": 0.0191,
+        "daily_energy_share": 0.0683,
+        "peak_index": 0.642,
+        "peak_vs_daily": 0.28
+      },
+      "Geç akşam pikli (20:00)": {
+        "meter_share": 0.5261,
+        "peak_energy_share": 0.5867,
+        "daily_energy_share": 0.5452,
+        "peak_index": 1.115,
+        "peak_vs_daily": 1.076
+      }
+    }
+  },
+  "figures": [
+    "ogr5_yuk_suresi.png",
+    "ogr5_takvim.png",
+    "ogr5_pik_saat_mevsim.png",
+    "ogr5_grup_katki.png",
+    "ogr5_eszamanlilik.png"
+  ]
+}
